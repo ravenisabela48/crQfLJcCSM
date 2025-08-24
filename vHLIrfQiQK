@@ -1,0 +1,18 @@
+import random
+
+list_of_items = ['apple', 'banana', 'orange', 'grape', 'watermelon']
+random_item = random.choice(list_of_items)
+
+print("Randomly selected item: ", random_item) 
+
+for i in range(10):
+    print("Random number:", random.randint(1, 100))
+
+if random_item == 'banana':
+    print("Congratulations! You've got a banana!")
+
+else:
+    print("Keep trying to get that banana!")
+
+random.shuffle(list_of_items)
+print("Shuffled list of items:", list_of_items)
